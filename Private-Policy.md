@@ -4,7 +4,7 @@ At owo-bot, accessible from http://owo-bot.xyz/, one of our main priorities is t
 
 If you have additional questions or require more information about our Privacy Policy, do not hesitate to contact us.
 
-This Privacy Policy applies only to our online activities and is valid for visitors to our website with regards to the information that they shared and/or collect in owo-bot. This policy is not applicable to any information collected offline or via channels other than this website. Our Privacy Policy was created with the help of the Free Privacy Policy Generator.
+This Privacy Policy applies only to our online activities and is valid for visitors to our website with regards to the information that they shared and/or collect in owo-bot. This policy is not applicable to any information collected offline or via channels other than this website.
 
 Consent
 By using this bot, you hereby consent to our Privacy Policy and agree to its terms.
